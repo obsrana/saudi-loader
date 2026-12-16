@@ -677,6 +677,7 @@ for _i = 1, #_e do
         _c = _c * 64 + _v
         _n = _n + 6
         if _n >= 8 then
+            _n = _n - 8
             local _b = math.floor(_c / (2 ^ _n)) % 256
             _c = _c % (2 ^ _n)
             _k = (_k * 73 + 41) % 256
