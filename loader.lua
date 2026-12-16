@@ -1,7 +1,7 @@
 
 local Library, Window, Flags, api = ...
 
-local url = "https://raw.githubusercontent.com/obsrana/saudi-loader/main/saudi.lua"
+local url = "https://raw.githubusercontent.com/obsrana/saudi-loader/refs/heads/main/saudi.lua"
 
 local source = game:HttpGet(url)
 local chunk, err = loadstring(source)
